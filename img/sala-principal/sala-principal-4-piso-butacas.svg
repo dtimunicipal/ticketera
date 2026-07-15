@@ -1,0 +1,21 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 30 750 480" width="100%" height="auto">
+	<defs>
+		<linearGradient id="vista-parcial-precio-4" >
+			<stop offset="50%" stop-color="white" />
+			<stop offset="0%" stop-color="#80B342" />
+		</linearGradient>
+		<linearGradient id="vista-parcial-precio-3" >
+			<stop offset="50%" stop-color="white" />
+			<stop offset="0%" stop-color="#A0579F" />
+		</linearGradient>
+	</defs>
+	<g id="anfiteatro">
+		<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+			<circle r="8" cx="250" cy="10" class="precio-2" id="u-12"/>
+			<text id="txt-u-12" x="250" y="11" class="t1" text-anchor="middle" alignment-baseline="middle">12</text>
+		</a>
+	</g>
+	<g id="escenario">
+		<text x="330" y="550" class="t2" alignment-baseline="middle">ESCENARIO</text>
+	</g>
+</svg>

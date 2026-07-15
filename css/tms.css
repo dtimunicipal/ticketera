@@ -1,0 +1,525 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+font-family: "Work Sans", sans-serif;
+font-optical-sizing: auto;
+font-style: normal;
+font-size: 1em;
+}
+p{
+    font-weight: 300;
+}
+@font-face {
+    font-family: Municipal;
+    src: url("MunicipalSans-Regular.ttf") format('truetype');
+    font-style: normal;
+    font-weight: normal;
+}
+
+
+/*COLORES TMS 2025*/
+
+/* .s0 { fill: none;stroke: #a49e9e;stroke-miterlimit:100 } */
+.nodisponible{stroke: #e8e8e4; fill: #e8e8e4 !important;}
+.sinprecio{background-color:#ffffff !important; fill: #0d1be85b !important;}
+.precio-gold{background-color:#e36c09 !important; fill: #e36c09 !important;}
+.precio-1{background-color:#D41D30 !important; fill:#D41D30 !important;}
+.precio-2{background-color: #8D4A11 !important; fill: #8D4A11 !important;}
+.precio-3{background-color: #A0579F !important; fill: #A0579F !important;}
+.precio-4{background-color: #80B342 !important; fill: #80B342 !important;}
+.precio-5{background-color: #77CEE0 !important; fill: #77CEE0 !important;}
+.precio-6{background-color: #00844C !important; fill: #00844C !important;}
+.precio-7{background-color: #4A337D !important; fill: #4A337D !important;}
+.precio-8{background-color: #938953 !important; fill: #938953 !important;}
+
+.btn-txt-butaca{text-decoration:none; cursor:pointer;}
+.btn-txt-butaca-nodisponible{cursor:not-allowed;}
+.t1 { font-size: 10px;fill: #ffffff;font-weight: 400;font-family: "WorkSans-Regular", "Work Sans" }
+.t1-nodisponible{visibility: hidden;}
+.t2 { font-size: 14px;fill: #000000;font-weight: 600;font-family: "WorkSans-SemiBold", "Work Sans" }
+.t3 { font-size: 12px;fill: #242424;font-weight: 300;font-family: "WorkSans-SemiBold", "Work Sans" }
+
+.color-txt-blanco{color: #fff !important}
+.color-txt-gris{color: #6d6d6d;}
+.color-txt-negro{color: #000 !important}
+.color-txt-opera-1{color: #ffd7d2;}
+.color-txt-opera-2{color: #b81643;}
+.color-txt-opera-3{color: #77132e;}
+.color-txt-ballet-1{color: #fff3b8;}
+.color-txt-ballet-2{color: #d2a543;}
+.color-txt-ballet-3{color: #ab8005;}
+.color-txt-concierto-1{color: #d0ecfc;}
+.color-txt-concierto-2{color: #0b75bb;}
+.color-txt-concierto-3{color: #1b4079;}
+.color-txt-pianista-1{color: #d3f4eb;}
+.color-txt-pianista-2{color: #43bbae;}
+.color-txt-pianista-3{color: #318274;}
+.color-txt-teatro-1{color: #e6def7;}
+.color-txt-teatro-2{color: #754db5;}
+.color-txt-teatro-3{color: #482974;}
+.color-txt-musical-1{color: #f5d1df;}
+.color-txt-musical-2{color: #ad216e;}
+.color-txt-musical-3{color: #891253;}
+.color-txt-familiar-1{color: #d4efb1;}
+.color-txt-familiar-2{color: #008a56;}
+.color-txt-familiar-3{color: #b61e3e;}
+.color-txt-tms-1{color: #c8c8c8;}
+.color-txt-tms-2{color: #555555;}
+.color-txt-tms-3{color: #000000;}
+
+.color-bg-blanco{background-color: #fff !important;}
+.color-bg-opera-1{background-color: #ffd7d2 !important;}
+.color-bg-opera-2{background-color: #b81643 !important;}
+.color-bg-opera-3{background-color: #77132e !important;}
+.color-bg-ballet-1{background-color: #fff3b8 !important;}
+.color-bg-ballet-2{background-color: #d2a543 !important;}
+.color-bg-ballet-3{background-color: #ab8005 !important;}
+.color-bg-concierto-1{background-color: #d0ecfc !important;}
+.color-bg-concierto-2{background-color: #0b75bb !important;}
+.color-bg-concierto-3{background-color: #1b4079 !important;}
+.color-bg-pianista-1{background-color: #d3f4eb !important;}
+.color-bg-pianista-2{background-color: #43bbae !important;}
+.color-bg-pianista-3{background-color: #318274 !important;}
+.color-bg-teatro-1{background-color: #e6def7 !important;}
+.color-bg-teatro-2{background-color: #754db5 !important;}
+.color-bg-teatro-3{background-color: #482974 !important;}
+.color-bg-musical-1{background-color: #f5d1df !important;}
+.color-bg-musical-2{background-color: #ad216e !important;}
+.color-bg-musical-3{background-color: #891253 !important;}
+.color-bg-familiar-1{background-color: #d4efb1 !important;}
+.color-bg-familiar-2{background-color: #008a56 !important;}
+.color-bg-familiar-3{background-color: #b61e3e !important;}
+.color-bg-tms-1{background-color: #c8c8c8 !important;}
+.color-bg-tms-2{background-color: #555555 !important;}
+.color-bg-tms-3{background-color: #000000 !important;}
+.color-bg-tiempo-carro-compras{background-color: #b61644 !important;}
+.color-bg-carro-compra-descuento{background-color: #f2f2f2 !important; /*min-height: 40px !important;*/}
+.color-bg-terminos-condiciones{background-color: #f2f2f2 !important;}
+.color-bg-carro-compra-valor{background-color: #c8c8c8 !important;}
+
+
+
+.color-border-tms-1{border: #555555 solid 1px;}
+.color-border-opera-1{border: #b81643 solid 1px;}
+.color-border-opera-top{border-top: 1px solid #b81643 !important;}
+.color-border-ballet-1{border: #d2a543 solid 1px;}
+.color-border-ballet-top{border-top: 1px solid #b2a543 !important;}
+.color-border-concierto-1{border: #0b75bb solid 1px;}
+.color-border-concierto-top{border-top: 1px solid #0b75bb !important;}
+.color-border-pianista-1{border: #43bbae solid 1px;}
+.color-border-pianista-top{border-top: 1px solid #43bbae !important;}
+.color-border-teatro-1{border: #754db5 solid 1px;}
+.color-border-musical-1{border: #ad216e solid 1px;}
+.color-border-familiar-1{border: #008a56 solid 1px;}
+.color-border-sombra{box-shadow: 0 0px 0px 0 rgba(0, 0, 0, 0.2), 0 1px 5px 0 rgba(0, 0, 0, 0.19);}
+
+.estado-ultimas-entradas{font-size:0.8em;color: #f91600}
+.estado-agotada{font-size:0.8em;color: #757575}
+.estado-nueva-funcion{font-size:0.8em;color: #268745;}
+
+.tooltip-inner {
+            background-color: #ffffff !important;
+            box-shadow: 0 0px 10px 0 rgba(0, 0, 0, 0.2), 0 1px 5px 0 rgba(0, 0, 0, 0.19);
+            color: #000 ;
+            font-size: smaller;
+        }
+.tooltip-arrow::before {border-top-color: #ffffff !important;}
+.row-titulo-alto{height: 250px;}
+.titulo-funciones{display: inline-block; background-color:black; padding:2px 10px; margin-left: 60px;}
+.span-titulo-funciones{display: inline-block; background-color:black; padding:2px 10px; margin-left: 60px; font-family: 'Municipal', sans-serif}
+
+.img-titulo{background-repeat: no-repeat; background-size: cover; background-position: center;}
+.img-bg-tms-1{background-image: url("../img/T25_Home_foto-Donaciones.jpg");}
+.img-titulo-bg-opera{background-image: url("../img/titulo-bg-opera.jpg");}
+.img-titulo-bg-ballet{background-image: url("../img/titulo-bg-opera.jpg");}
+.img-titulo-bg-concierto{background-image: url("../img/titulo-bg-opera.jpg");}
+.img-titulo-bg-pianista{background-image: url("../img/titulo-bg-opera.jpg");}
+.img-titulo-bg-teatro{background-image: url("../img/titulo-bg-opera.jpg");}
+.img-titulo-bg-musical{background-image: url("../img/titulo-bg-opera.jpg");}
+.img-titulo-bg-familiar{background-image: url("../img/titulo-bg-familiar.jpg");}
+.img-titulo-visitas-guiadas{background-image: url("../img/Titulo-Visitas-guiadas.jpg");}
+.img-titulo-donaciones{background-image: url("../img/T25_Home_foto-Donaciones.jpg");};
+.img-titulo-bg-abonos{background-image: url("../img/titulo-bg-opera.jpg");}
+.img-titulo-bg-carro-compra{background-image: url("../img/titulo-bg-carro-compras.jpg");}
+
+.nav-link {
+    border-bottom: 1px solid #fff;
+}
+.nav-link:hover {
+    border-bottom: 1px solid #b81643;
+}
+.nav-link.active {
+    border-bottom: 1px solid #b81643;
+}
+.nav-item{
+font-size: 0.8em;
+}
+
+.move-right a {
+  display: inline-block;
+}
+
+h1 {
+    font-family: "Municipal", sans-serif;
+    font-optical-sizing: auto;
+    font-weight:lighter;
+}
+h2 {
+    font-weight: 200;
+}
+h3, h4, h5, h6{
+    font-weight:500;
+}
+.span-texto-small{
+    font-size: 0.7em;
+}
+.hr-resumen-compras{
+    height:2px;
+    border-width:0;
+    color:red;
+    /* background-color:yellowgreen; */
+    width: 250px;
+    margin:0;
+    opacity: 100;
+}
+.offcanvas-header .offcanvas-title {
+      text-align: center;
+      flex-grow: 1; /* Allows the title to take up available space for centering */
+    }
+.carousel {
+    position: relative;
+}           
+.carousel-control-prev , .carousel-control-next {
+    position: absolute;
+    top: 50%;
+    color: blue;
+    transform: TranslateY(-50%);
+}
+.carousel-control-prev {
+    right: auto;
+    left: -20px;
+}
+.carousel-control-next {
+    left: auto;
+    right: -20px;
+}
+
+.carousel-indicators {
+  margin-bottom: 0px;
+}
+.carousel-indicators [data-bs-target] {
+box-sizing: content-box;
+flex: 0 1 auto;
+width: 3px;
+height: 3px;
+padding: 0;
+margin-right: 3px;
+margin-left: 3px;
+text-indent: -999px;
+cursor: pointer;
+background-color: var(--bs-carousel-indicator-active-bg);
+background-clip: padding-box;
+border: 0;
+border-top: 0px solid transparent;
+border-bottom: 0px solid transparent;
+opacity: .5;
+transition: opacity .6s ease;
+}
+.carousel-indicators .active{
+background-color: red;
+width: 30px;
+height: 3px;
+transition: opacity .2s ease;
+}
+.carousel-item img{
+    min-height: 200px;
+}
+
+/*TAJETAS*/
+.card{
+    border-radius: 0;
+}
+.card_home{
+    background-position:50%;
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+    height: 380px;
+    background-size: cover;
+}
+.card-header:first-child {
+    border-radius: 0;
+    height: 300px;
+}
+.card-texto-imagen{
+    color: #fff;
+}
+.home-card-img{
+    height: 150px;
+}
+.card-footer{
+    background-color: #fff;
+}
+.card_abonos{
+    background-position:top center;
+    overflow: hidden;
+    position: relative;
+    background-size:cover;
+}
+.card-header-abonos{
+    border-radius: 0;
+    height: 270px;
+}
+
+/*TARJETAS FIN COMPRA*/
+.card-contenedor{
+    position: relative;
+    height: 150px;
+}
+.card-vertical-centrado{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/*TARJETAS DONACIONES*/
+.card-montodonacion{
+    display: flex;
+    align-items: center;
+    width: 250px;
+    height: 80px;
+    padding: 10px;
+    margin: 10px;
+}
+.card-montodonacionotro{
+    display: flex;
+    align-items: center;
+    width: 520px;
+    height: 80px;
+    padding: 10px;
+    margin: 10px;
+}
+
+/* .bottom-left {
+  position: absolute;
+  bottom: 8px;
+  left: 16px;
+} */
+
+/*BOTONES*/
+.btn{
+    border-radius: 0;
+}
+.btn-ancho{
+    min-width: 190px;
+}
+.sombra{
+    /* transition: 1s; */
+    box-shadow: 0 0px 0px 0 rgba(0, 0, 0, 0.2), 0 1px 5px 0 rgba(0, 0, 0, 0.19);
+    top: 0;
+    transition: top ease 0.5s;
+}
+.sombra:hover{
+    box-shadow: 0px 10px 8px rgba(0, 0, 0, 0.2), 0 0px 5px 0 rgba(0, 0, 0, 0.19);
+    top: -10px;
+}
+.btn-outline{
+    font-family: "Work Sans", sans-serif;
+}
+.btn-platea{
+    border-color: #d2732c;
+    color: #d2732c;
+    padding: 5px 30px;
+}
+.btn-platea:hover{
+    background-color: #d2732c;
+    color: #ffffff;
+}
+.btn-primer-piso{
+    border-color: #844f20;
+    color: #844f20;
+    padding: 5px 11px;
+}
+.btn-primer-piso:hover{
+    background-color: #844f20;
+    color: #ffffff;
+}
+.btn-segundo-piso{
+    border-color: #c23738;
+    color: #c23738;
+    padding: 5px 11px;
+}
+.btn-segundo-piso:hover{
+    background-color: #c23738;
+    color: #ffffff;
+}
+.btn-tercer-piso{
+    border-color: #955d9a;
+    color: #955d9a;
+    padding: 5px 11px;
+}
+.btn-tercer-piso:hover{
+    background-color: #955d9a;
+    color: #ffffff;
+}
+.btn-anfiteatro{
+    border-color: #8ab053;
+    color: #8ab053;
+    padding: 5px 11px;
+}
+.btn-anfiteatro:hover{
+    background-color: #8ab053;
+    color: #ffffff;
+}
+.btn-galeria{
+    border-color: #757575;
+    color: #757575;
+    padding: 5px 32px;
+}
+.btn-galeria:hover{
+    background-color: #757575;
+    color: #ffffff;
+}
+.btn-foso{
+    border-color: #d2732c;
+    color: #d2732c;
+    padding: 5px 32px;
+}
+.btn-foso:hover{
+    background-color: #d2732c;
+    color: #ffffff;
+}
+.btn-span-precios{
+    font-size: 0.7em;
+}
+/* .btn-precios{
+    border-radius: 50% !important;
+} */
+.btn-login-compra{
+    font-size: 1.5em;
+}
+.btn-carro-compra{
+    font-size: 1.5em;
+}
+.btn-volver{text-decoration: none;}
+
+/*INPUT*/
+.selectborder0{
+    outline: 0;
+    border-width: 0 0 1px;
+    border-radius: 0;
+    border-color: black;
+}
+.input-checkbox-terminos-condiciones{display:inline-block; cursor: pointer;}
+.label-terminos-condiciones {display: inline-block; max-width:94%;}
+
+/*PASOS*/
+.step-container {
+  position: relative;
+  text-align: center;
+  margin-top: -30px; 
+  /* margin-left:10px;  */
+  margin-right:10px;
+  /* transform: translateY(-10%); */
+}
+.step-circle {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #d8d8d8;
+  font-weight: bold;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+.txt-circle{
+    font-size: 0.7em;
+}
+.step-activo{
+    background-color: #000000;
+}
+/*MEDIOS DE PAGO*/
+.img-medio-pago{
+    /* background-image: url("../img/mercado-pago.png"); */
+    background-size: cover;
+    background-position: center right;
+    background-repeat: no-repeat;
+    width: 140px;
+    height: fit-content;
+}
+
+.img-tipo-pago {
+    height: auto;
+    width: 210px;
+    margin: 10px;
+}
+
+/*TABLA FECHAS FUNCIONES*/
+.tabla-funciones-fecha tr {
+  height: 100px;
+}
+/*FOOTER*/
+.footer {
+    /* border-top: 1px solid black;
+    border-bottom: 1px solid black; */
+    padding: 20px 0px;
+}
+.footer p{
+    font-size: 0.9em;
+}
+.footer-tms{
+    font-size: 0.9em;
+}
+.footer .rrss{
+    display: flex!important;
+    flex-direction:column;
+    justify-content:stretch;
+    align-items: center;
+    float: left;
+    width: 48px;
+    transition: all 0.1s linear;
+}
+.footer .rrss:hover{
+    transform:scale(1.4);
+}
+.footer-logo {
+    text-align: right;
+}
+
+.vertical-text{
+    writing-mode: tb-rl;
+        transform: rotate(-180deg);
+}
+
+@media only screen and (max-width: 768px) {
+    .footer-logo {
+        padding-top: 30px;
+        display: inline-block;
+        text-align: center;
+    }
+    .card-home{
+        height: 280px;
+    }
+    .card_abonos{
+        background-position:70%;
+        overflow: hidden;
+        position: relative;
+        background-size:cover;
+    }
+    .titulo-funciones{margin-left: 10px;}
+    .span-titulo-funciones{margin-left: 10px;}
+    .step-container {margin-bottom: -90px;}
+    .txt-circle{font-size: 0.7em;}
+    .btn-ancho{min-width: 130px;}
+    .navbar[data-bs-theme="light"] {
+    background-color: var(--bs-dark) !important; /* Apply dark background */
+    --bs-navbar-color: rgba(255, 255, 255, 0.75); /* Light text color */
+    --bs-navbar-hover-color: rgba(255, 255, 255, 1);
+    --bs-navbar-active-color: #fff;
+    --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.75%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+    --bs-navbar-toggler-border-color: rgba(255, 255, 255, 0.1);
+  }
+}
