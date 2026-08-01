@@ -886,7 +886,6 @@
 											<text id="txt-c-32" x="26" y="151" class="t1" text-anchor="middle" alignment-baseline="middle">32</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<!-- <circle r="8" cx="8" cy="110" class="precio-4" id="c-34"/> -->
 											<rect width="15" height="15" x="1" y="142" class="precio-7" id="c-34"/>
 											<text id="txt-c-34" x="8" y="151" class="t1" text-anchor="middle" alignment-baseline="middle">34</text>
 										</a>
@@ -2067,51 +2066,51 @@
 
 										<text id="txt" x="507" y="75" class="t2" text-anchor="middle" alignment-baseline="middle">B</text>
 											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-												<rect width="14" height="14" x="155" y="286" fill="url('#vista-parcial-precio-7')" id="b-70"></rect>
+												<circle r="8" cx="162" cy="293" fill="url('#vista-parcial-precio-7')" id="b-70"/>
 												<text id="txt-b-70" x="162" y="294" class="t1" text-anchor="middle" alignment-baseline="middle">70</text>	
 											</a>
 											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-												<rect width="14" height="14" x="171" y="274" fill="url('#vista-parcial-precio-7')" id="b-68"></rect>
+												<circle r="8" cx="178" cy="281" fill="url('#vista-parcial-precio-7')" id="b-68"/>
 												<text id="txt-b-68" x="178" y="282" class="t1" text-anchor="middle" alignment-baseline="middle">68</text>
 											</a>
 											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-												<rect width="14" height="14" x="187" y="262" fill="url('#vista-parcial-precio-7')" id="b-66"></rect>
+												<circle r="8" cx="194" cy="269" fill="url('#vista-parcial-precio-7')" id="b-66"/>
 												<text id="txt-b-66" x="194" y="270" class="t1" text-anchor="middle" alignment-baseline="middle">66</text>
 											</a>
 											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-												<rect width="14" height="14" x="203" y="252" fill="url('#vista-parcial-precio-7')" id="b-64"></rect>
+												<circle r="8" cx="210" cy="259" fill="url('#vista-parcial-precio-7')" id="b-64"/>
 												<text id="txt-b-64" x="210" y="260" class="t1" text-anchor="middle" alignment-baseline="middle">64</text>
 											</a>
 											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-												<rect width="14" height="14" x="221" y="240" fill="url('#vista-parcial-precio-7')" id="b-62"></rect>
+												<circle r="8" cx="228" cy="247" fill="url('#vista-parcial-precio-7')" id="b-62"/>
 												<text id="txt-b-62" x="228" y="248" class="t1" text-anchor="middle" alignment-baseline="middle">62</text>
 											</a>
 											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-												<rect width="14" height="14" x="237" y="228" fill="url('#vista-parcial-precio-7')" id="b-60"></rect>
+												<circle r="8" cx="244" cy="235" fill="url('#vista-parcial-precio-7')" id="b-60"/>
 												<text id="txt-b-60" x="244" y="236" class="t1" text-anchor="middle" alignment-baseline="middle">60</text>
 											</a>
 											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-												<rect width="14" height="14" x="266" y="209" fill="url('#vista-parcial-precio-7')" id="b-58"></rect>
+												<circle r="8" cx="273" cy="216" fill="url('#vista-parcial-precio-7')" id="b-58"/>
 												<text id="txt-b-58" x="273" y="217" class="t1" text-anchor="middle" alignment-baseline="middle">58</text>
 											</a>
 											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-												<rect width="14" height="14" x="284" y="197" fill="url('#vista-parcial-precio-7')" id="b-56"></rect>
+												<circle r="8" cx="291" cy="204" fill="url('#vista-parcial-precio-7')" id="b-56"/>
 												<text id="txt-b-56" x="291" y="205" class="t1" text-anchor="middle" alignment-baseline="middle">56</text>
 											</a>
 											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-												<rect width="14" height="14" x="302" y="185" fill="url('#vista-parcial-precio-7')" id="b-54"></rect>
+												<circle r="8" cx="309" cy="192" fill="url('#vista-parcial-precio-7')" id="b-54"/>
 												<text id="txt-b-54" x="309" y="193" class="t1" text-anchor="middle" alignment-baseline="middle">54</text>
 											</a>
 											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-												<rect width="14" height="14" x="320" y="173" fill="url('#vista-parcial-precio-7')" id="b-52"></rect>
+												<circle r="8" cx="327" cy="180" fill="url('#vista-parcial-precio-7')" id="b-52"/>
 												<text id="txt-b-52" x="327" y="181" class="t1" text-anchor="middle" alignment-baseline="middle">52</text>
 											</a>
 											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-												<rect width="14" height="14" x="338" y="161" fill="url('#vista-parcial-precio-7')" id="b-50"></rect>
+												<circle r="8" cx="345" cy="168" fill="url('#vista-parcial-precio-7')" id="b-50"/>
 												<text id="txt-b-50" x="345" y="169" class="t1" text-anchor="middle" alignment-baseline="middle">50</text>
 											</a>
 											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-												<rect width="14" height="14" x="356" y="149" fill="url('#vista-parcial-precio-7')" id="b-48"></rect>
+												<circle r="8" cx="363" cy="156" fill="url('#vista-parcial-precio-7')" id="b-48"/>
 												<text id="txt-b-48" x="363" y="157" class="t1" text-anchor="middle" alignment-baseline="middle">48</text>
 											</a>
 											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
@@ -2138,55 +2137,55 @@
 												<circle r="8" cx="477" cy="83" fill="url('#vista-parcial-precio-6')" id="b-36"/>
 												<text id="txt-b-36" x="477" y="84" class="t1" text-anchor="middle" alignment-baseline="middle">36</text>
 											</a>
-										<text id="txt" x="140" y="305" class="t2" text-anchor="middle" alignment-baseline="middle">B</text>
+										<text id="txt" x="142" y="305" class="t2" text-anchor="middle" alignment-baseline="middle">B</text>
 
 										<text id="txt" x="507" y="51" class="t2" text-anchor="middle" alignment-baseline="middle">C</text>
 											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">	
-												<circle r="8" cx="188" cy="234" fill="url('#vista-parcial-precio-7')" id="c-46"/>
+												<rect width="14" height="14" x="181" y="226" fill="url('#vista-parcial-precio-7')" id="c-46"></rect>
 												<text id="txt-c-46" x="188" y="234" class="t1" text-anchor="middle" alignment-baseline="middle">46</text>
 											</a>
 											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-												<circle r="8" cx="205" cy="223" fill="url('#vista-parcial-precio-7')" id="c-44"/>
+												<rect width="14" height="14" x="198" y="216" fill="url('#vista-parcial-precio-7')" id="c-44"></rect>
 												<text id="txt-c-44" x="205" y="224" class="t1" text-anchor="middle" alignment-baseline="middle">44</text>
 											</a>
 											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-												<circle r="8" cx="222" cy="213" fill="url('#vista-parcial-precio-7')" id="c-42"/>
+												<rect width="14" height="14" x="215" y="206" fill="url('#vista-parcial-precio-7')" id="c-42"></rect>
 												<text id="txt-c-42" x="222" y="214" class="t1" text-anchor="middle" alignment-baseline="middle">42</text>
 											</a>
 											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-												<circle r="8" cx="256" cy="188" fill="url('#vista-parcial-precio-7')" id="c-40"/>
+												<rect width="14" height="14" x="249" y="181" fill="url('#vista-parcial-precio-7')" id="c-40"></rect>
 												<text id="txt-c-40" x="256" y="189" class="t1" text-anchor="middle" alignment-baseline="middle">40</text>
 											</a>
 											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-												<circle r="8" cx="273" cy="177" fill="url('#vista-parcial-precio-7')" id="c-38"/>
+												<rect width="14" height="14" x="266" y="170" fill="url('#vista-parcial-precio-7')" id="c-38"></rect>
 												<text id="txt-c-38" x="273" y="178" class="t1" text-anchor="middle" alignment-baseline="middle">38</text>
 											</a>
 											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-												<circle r="8" cx="290" cy="166" fill="url('#vista-parcial-precio-7')" id="c-36"/>
+												<rect width="14" height="14" x="283" y="159" fill="url('#vista-parcial-precio-7')" id="c-36"></rect>
 												<text id="txt-c-36" x="290" y="167" class="t1" text-anchor="middle" alignment-baseline="middle">36</text>
 											</a>
 											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-												<circle r="8" cx="307" cy="155" fill="url('#vista-parcial-precio-7')" id="c-34"/>
+												<rect width="14" height="14" x="300" y="148" fill="url('#vista-parcial-precio-7')" id="c-34"></rect>
 												<text id="txt-c-34" x="307" y="156" class="t1" text-anchor="middle" alignment-baseline="middle">34</text>
 											</a>
 											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-												<circle r="8" cx="324" cy="144" fill="url('#vista-parcial-precio-7')" id="c-32"/>
+												<rect width="14" height="14" x="317" y="137" fill="url('#vista-parcial-precio-7')" id="c-32"></rect>
 												<text id="txt-c-32" x="324" y="145" class="t1" text-anchor="middle" alignment-baseline="middle">32</text>
 											</a>
 											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-												<circle r="8" cx="341" cy="133" fill="url('#vista-parcial-precio-7')" id="c-30"/>
+												<rect width="14" height="14" x="334" y="126" fill="url('#vista-parcial-precio-7')" id="c-30"></rect>
 												<text id="txt-c-30" x="341" y="134" class="t1" text-anchor="middle" alignment-baseline="middle">30</text>
 											</a>
 											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-												<circle r="8" cx="375" cy="113" fill="url('#vista-parcial-precio-7')" id="c-28"/>
+												<rect width="14" height="14" x="368" y="106" fill="url('#vista-parcial-precio-7')" id="c-28"></rect>
 												<text id="txt-c-28" x="375" y="114" class="t1" text-anchor="middle" alignment-baseline="middle">28</text>
 											</a>
 											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-												<circle r="8" cx="392" cy="103" fill="url('#vista-parcial-precio-7')" id="c-26"/>
+												<rect width="14" height="14" x="385" y="96" fill="url('#vista-parcial-precio-7')" id="c-26"></rect>
 												<text id="txt-c-26" x="392" y="104" class="t1" text-anchor="middle" alignment-baseline="middle">26</text>
 											</a>
 											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-												<circle r="8" cx="409" cy="93" fill="url('#vista-parcial-precio-7')" id="c-24"/>
+												<rect width="14" height="14" x="402" y="86" fill="url('#vista-parcial-precio-7')" id="c-24"></rect>
 												<text id="txt-c-24" x="409" y="94" class="t1" text-anchor="middle" alignment-baseline="middle">24</text>
 											</a>
 											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
@@ -2201,7 +2200,7 @@
 												<circle r="8" cx="460" cy="63" fill="url('#vista-parcial-precio-5')" id="c-18"/>
 												<text id="txt-c-18" x="460" y="64" class="t1" text-anchor="middle" alignment-baseline="middle">18</text>
 											</a>
-										<text id="txt" x="165" y="251" class="t2" text-anchor="middle" alignment-baseline="middle">C</text>
+										<text id="txt" x="170" y="244" class="t2" text-anchor="middle" alignment-baseline="middle">C</text>
 									</g>
 									<g id="division">
 										 <line x1="50" y1="460" x2="700" y2="460" stroke="gray" stroke-width="1" />
@@ -2244,249 +2243,250 @@
 										<text x="346" y="0" class="t3" alignment-baseline="middle">(DERECHA)</text>
 									</g>
 									<g id="balcon-der">
-										<text id="txt" x="210" y="103" class="t2" text-anchor="middle" alignment-baseline="middle">A</text>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="610" cy="360" fill="url('#vista-parcial-precio-5')" id="a-87"/>
-											<text id="txt-a-87" x="610" y="361" class="t1" text-anchor="middle" alignment-baseline="middle">87</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="595" cy="350" fill="url('#vista-parcial-precio-5')" id="a-85"/>
-											<text id="txt-a-85" x="595" y="351" class="t1" text-anchor="middle" alignment-baseline="middle">85</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="580" cy="340" fill="url('#vista-parcial-precio-5')" id="a-83"/>
-											<text id="txt-a-83" x="580" y="341" class="t1" text-anchor="middle" alignment-baseline="middle">83</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="565" cy="330" fill="url('#vista-parcial-precio-5')" id="a-81"/>
-											<text id="txt-a-81" x="565" y="331" class="t1" text-anchor="middle" alignment-baseline="middle">81</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="550" cy="320" fill="url('#vista-parcial-precio-5')" id="a-79"/>
-											<text id="txt-a-79" x="550" y="321" class="t1" text-anchor="middle" alignment-baseline="middle">79</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="535" cy="310" fill="url('#vista-parcial-precio-6')" id="a-77"/>
-											<text id="txt-a-77" x="535" y="311" class="t1" text-anchor="middle" alignment-baseline="middle">77</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="520" cy="300" fill="url('#vista-parcial-precio-6')" id="a-75"/>
-											<text id="txt-a-75" x="520" y="301" class="t1" text-anchor="middle" alignment-baseline="middle">75</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="505" cy="290" fill="url('#vista-parcial-precio-6')" id="a-73"/>
-											<text id="txt-a-73" x="505" y="291" class="t1" text-anchor="middle" alignment-baseline="middle">73</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="490" cy="280" fill="url('#vista-parcial-precio-6')" id="a-71"/>
-											<text id="txt-a-71" x="490" y="281" class="t1" text-anchor="middle" alignment-baseline="middle">71</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="475" cy="270" fill="url('#vista-parcial-precio-6')" id="a-69"/>
-											<text id="txt-a-69" x="475" y="271" class="t1" text-anchor="middle" alignment-baseline="middle">69</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="460" cy="260" fill="url('#vista-parcial-precio-6')" id="a-67"/>
-											<text id="txt-a-67" x="460" y="261" class="t1" text-anchor="middle" alignment-baseline="middle">67</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="445" cy="250" fill="url('#vista-parcial-precio-6')" id="a-65"/>
-											<text id="txt-a-65" x="445" y="251" class="t1" text-anchor="middle" alignment-baseline="middle">65</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="430" cy="240" fill="url('#vista-parcial-precio-6')" id="a-63"/>
-											<text id="txt-a-63" x="430" y="241" class="t1" text-anchor="middle" alignment-baseline="middle">63</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="415" cy="230" fill="url('#vista-parcial-precio-6')" id="a-61"/>
-											<text id="txt-a-61" x="415" y="231" class="t1" text-anchor="middle" alignment-baseline="middle">61</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="400" cy="220" fill="url('#vista-parcial-precio-6')" id="a-59"/>
-											<text id="txt-a-59" x="400" y="221" class="t1" text-anchor="middle" alignment-baseline="middle">59</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="385" cy="210" fill="url('#vista-parcial-precio-6')" id="a-57"/>
-											<text id="txt-a-57" x="385" y="211" class="t1" text-anchor="middle" alignment-baseline="middle">57</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="370" cy="200" fill="url('#vista-parcial-precio-6')" id="a-55"/>
-											<text id="txt-a-55" x="370" y="201" class="t1" text-anchor="middle" alignment-baseline="middle">55</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="355" cy="190" fill="url('#vista-parcial-precio-6')" id="a-53"/>
-											<text id="txt-a-53" x="355" y="191" class="t1" text-anchor="middle" alignment-baseline="middle">53</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="340" cy="180" fill="url('#vista-parcial-precio-6')" id="a-51"/>
-											<text id="txt-a-51" x="340" y="181" class="t1" text-anchor="middle" alignment-baseline="middle">51</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="325" cy="170" fill="url('#vista-parcial-precio-4')" id="a-49"/>
-											<text id="txt-a-49" x="325" y="171" class="t1" text-anchor="middle" alignment-baseline="middle">49</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="310" cy="160" fill="url('#vista-parcial-precio-4')" id="a-47"/>
-											<text id="txt-a-47" x="310" y="161" class="t1" text-anchor="middle" alignment-baseline="middle">47</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="295" cy="150" fill="url('#vista-parcial-precio-7')" id="a-45"/>
-											<text id="txt-a-45" x="295" y="151" class="t1" text-anchor="middle" alignment-baseline="middle">45</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="280" cy="140" fill="url('#vista-parcial-precio-7')" id="a-43"/>
-											<text id="txt-a-43" x="280" y="141" class="t1" text-anchor="middle" alignment-baseline="middle">43</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="265" cy="130" fill="url('#vista-parcial-precio-7')" id="a-41"/>
-											<text id="txt-a-41" x="265" y="131" class="t1" text-anchor="middle" alignment-baseline="middle">41</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="250" cy="120" fill="url('#vista-parcial-precio-7')" id="a-39"/>
-											<text id="txt-a-39" x="250" y="121" class="t1" text-anchor="middle" alignment-baseline="middle">39</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="235" cy="110" fill="url('#vista-parcial-precio-7')" id="a-37"/>
-											<text id="txt-a-37" x="235" y="111" class="t1" text-anchor="middle" alignment-baseline="middle">37</text>
-										</a>
+										<text id="txt" x="200" y="101" class="t2" text-anchor="middle" alignment-baseline="middle">A</text>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="595" cy="360" fill="url('#vista-parcial-precio-5')" id="a-87"/>
+												<text id="txt-a-87" x="595" y="361" class="t1" text-anchor="middle" alignment-baseline="middle">87</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="580" cy="350" fill="url('#vista-parcial-precio-5')" id="a-85"/>
+												<text id="txt-a-85" x="580" y="351" class="t1" text-anchor="middle" alignment-baseline="middle">85</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="565" cy="340" fill="url('#vista-parcial-precio-5')" id="a-83"/>
+												<text id="txt-a-83" x="565" y="341" class="t1" text-anchor="middle" alignment-baseline="middle">83</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="550" cy="330" fill="url('#vista-parcial-precio-5')" id="a-81"/>
+												<text id="txt-a-81" x="550" y="331" class="t1" text-anchor="middle" alignment-baseline="middle">81</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="535" cy="320" fill="url('#vista-parcial-precio-5')" id="a-79"/>
+												<text id="txt-a-79" x="535" y="321" class="t1" text-anchor="middle" alignment-baseline="middle">79</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="520" cy="310" fill="url('#vista-parcial-precio-6')" id="a-77"/>
+												<text id="txt-a-77" x="520" y="311" class="t1" text-anchor="middle" alignment-baseline="middle">77</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="505" cy="300" fill="url('#vista-parcial-precio-6')" id="a-75"/>
+												<text id="txt-a-75" x="505" y="301" class="t1" text-anchor="middle" alignment-baseline="middle">75</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="490" cy="290" fill="url('#vista-parcial-precio-6')" id="a-73"/>
+												<text id="txt-a-73" x="490" y="291" class="t1" text-anchor="middle" alignment-baseline="middle">73</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="475" cy="280" fill="url('#vista-parcial-precio-6')" id="a-71"/>
+												<text id="txt-a-71" x="475" y="281" class="t1" text-anchor="middle" alignment-baseline="middle">71</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="460" cy="270" fill="url('#vista-parcial-precio-6')" id="a-69"/>
+												<text id="txt-a-69" x="460" y="271" class="t1" text-anchor="middle" alignment-baseline="middle">69</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="445" cy="260" fill="url('#vista-parcial-precio-6')" id="a-67"/>
+												<text id="txt-a-67" x="445" y="261" class="t1" text-anchor="middle" alignment-baseline="middle">67</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="430" cy="250" fill="url('#vista-parcial-precio-6')" id="a-65"/>
+												<text id="txt-a-65" x="430" y="251" class="t1" text-anchor="middle" alignment-baseline="middle">65</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="415" cy="240" fill="url('#vista-parcial-precio-6')" id="a-63"/>
+												<text id="txt-a-63" x="415" y="241" class="t1" text-anchor="middle" alignment-baseline="middle">63</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="400" cy="230" fill="url('#vista-parcial-precio-6')" id="a-61"/>
+												<text id="txt-a-61" x="400" y="231" class="t1" text-anchor="middle" alignment-baseline="middle">61</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="385" cy="220" fill="url('#vista-parcial-precio-6')" id="a-59"/>
+												<text id="txt-a-59" x="385" y="221" class="t1" text-anchor="middle" alignment-baseline="middle">59</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">	
+												<circle r="8" cx="370" cy="210" fill="url('#vista-parcial-precio-6')" id="a-57"/>
+												<text id="txt-a-57" x="370" y="211" class="t1" text-anchor="middle" alignment-baseline="middle">57</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="355" cy="200" fill="url('#vista-parcial-precio-6')" id="a-55"/>
+												<text id="txt-a-55" x="355" y="201" class="t1" text-anchor="middle" alignment-baseline="middle">55</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="340" cy="190" fill="url('#vista-parcial-precio-6')" id="a-53"/>
+												<text id="txt-a-53" x="340" y="191" class="t1" text-anchor="middle" alignment-baseline="middle">53</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="325" cy="180" fill="url('#vista-parcial-precio-6')" id="a-51"/>
+												<text id="txt-a-51" x="325" y="181" class="t1" text-anchor="middle" alignment-baseline="middle">51</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="310" cy="170" fill="url('#vista-parcial-precio-4')" id="a-49"/>
+												<text id="txt-a-49" x="310" y="171" class="t1" text-anchor="middle" alignment-baseline="middle">49</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="295" cy="160" fill="url('#vista-parcial-precio-4')" id="a-47"/>
+												<text id="txt-a-47" x="295" y="161" class="t1" text-anchor="middle" alignment-baseline="middle">47</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="280" cy="150" fill="url('#vista-parcial-precio-7')" id="a-45"/>
+												<text id="txt-a-45" x="280" y="151" class="t1" text-anchor="middle" alignment-baseline="middle">45</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="265" cy="140" fill="url('#vista-parcial-precio-7')" id="a-43"/>
+												<text id="txt-a-43" x="265" y="141" class="t1" text-anchor="middle" alignment-baseline="middle">43</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="250" cy="130" fill="url('#vista-parcial-precio-7')" id="a-41"/>
+												<text id="txt-a-41" x="250" y="131" class="t1" text-anchor="middle" alignment-baseline="middle">41</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="235" cy="120" fill="url('#vista-parcial-precio-7')" id="a-39"/>
+												<text id="txt-a-39" x="235" y="121" class="t1" text-anchor="middle" alignment-baseline="middle">39</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="220" cy="110" fill="url('#vista-parcial-precio-7')" id="a-37"/>
+												<text id="txt-a-37" x="220" y="111" class="t1" text-anchor="middle" alignment-baseline="middle">37</text>
+											</a>
+										<text id="txt" x="615" y="375" class="t2" text-anchor="middle" alignment-baseline="middle">A</text>
 
+										<text id="txt" x="200" y="75" class="t2" text-anchor="middle" alignment-baseline="middle">B</text>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="547" cy="293" fill="url('#vista-parcial-precio-7')" id="b-73"/>
+												<text id="txt-b-73" x="547" y="294" class="t1" text-anchor="middle" alignment-baseline="middle">73</text>	
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="530" cy="281" fill="url('#vista-parcial-precio-7')" id="b-71"/>
+												<text id="txt-b-71" x="530" y="282" class="t1" text-anchor="middle" alignment-baseline="middle">71</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="513" cy="269" fill="url('#vista-parcial-precio-7')" id="b-69"/>
+												<text id="txt-b-69" x="513" y="270" class="t1" text-anchor="middle" alignment-baseline="middle">69</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="496" cy="259" fill="url('#vista-parcial-precio-7')" id="b-67"/>
+												<text id="txt-b-67" x="496" y="260" class="t1" text-anchor="middle" alignment-baseline="middle">67</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="479" cy="247" fill="url('#vista-parcial-precio-7')" id="b-65"/>
+												<text id="txt-b-65" x="479" y="248" class="t1" text-anchor="middle" alignment-baseline="middle">65</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="461" cy="235" fill="url('#vista-parcial-precio-7')" id="b-63"/>
+												<text id="txt-b-63" x="461" y="236" class="t1" text-anchor="middle" alignment-baseline="middle">63</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="431" cy="216" fill="url('#vista-parcial-precio-7')" id="b-61"/>
+												<text id="txt-b-61" x="431" y="217" class="t1" text-anchor="middle" alignment-baseline="middle">61</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="414" cy="204" fill="url('#vista-parcial-precio-7')" id="b-59"/>
+												<text id="txt-b-59" x="414" y="205" class="t1" text-anchor="middle" alignment-baseline="middle">59</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="396" cy="192" fill="url('#vista-parcial-precio-7')" id="b-57"/>
+												<text id="txt-b-57" x="396" y="193" class="t1" text-anchor="middle" alignment-baseline="middle">57</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="376" cy="180" fill="url('#vista-parcial-precio-7')" id="b-55"/>
+												<text id="txt-b-55" x="376" y="181" class="t1" text-anchor="middle" alignment-baseline="middle">55</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="358" cy="168" fill="url('#vista-parcial-precio-7')" id="b-53"/>
+												<text id="txt-b-53" x="358" y="169" class="t1" text-anchor="middle" alignment-baseline="middle">53</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="339" cy="156" fill="url('#vista-parcial-precio-7')" id="b-51"/>
+												<text id="txt-b-51" x="339" y="157" class="t1" text-anchor="middle" alignment-baseline="middle">51</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="313" cy="140" fill="url('#vista-parcial-precio-7')" id="b-49"/>
+												<text id="txt-b-49" x="313" y="141" class="t1" text-anchor="middle" alignment-baseline="middle">49</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="296" cy="130" fill="url('#vista-parcial-precio-7')" id="b-47"/>
+												<text id="txt-b-47" x="296" y="131" class="t1" text-anchor="middle" alignment-baseline="middle">47</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="279" cy="118" fill="url('#vista-parcial-precio-6')" id="b-45"/>
+												<text id="txt-b-45" x="279" y="119" class="t1" text-anchor="middle" alignment-baseline="middle">45</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="262" cy="105" fill="url('#vista-parcial-precio-6')" id="b-43"/>
+												<text id="txt-b-43" x="262" y="106" class="t1" text-anchor="middle" alignment-baseline="middle">43</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="245" cy="93" fill="url('#vista-parcial-precio-6')" id="b-41"/>
+												<text id="txt-b-41" x="245" y="94" class="t1" text-anchor="middle" alignment-baseline="middle">41</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="228" cy="83" fill="url('#vista-parcial-precio-6')" id="b-39"/>
+												<text id="txt-b-39" x="228" y="84" class="t1" text-anchor="middle" alignment-baseline="middle">39</text>
+											</a>
+										<text id="txt" x="562" y="305" class="t2" text-anchor="middle" alignment-baseline="middle">B</text>
 
-										<text id="txt" x="210" y="80" class="t2" text-anchor="middle" alignment-baseline="middle">B</text>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<rect width="14" height="14" x="555" y="286" fill="url('#vista-parcial-precio-7')" id="b-73"></rect>
-											<text id="txt-b-73" x="562" y="294" class="t1" text-anchor="middle" alignment-baseline="middle">73</text>	
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<rect width="14" height="14" x="538" y="274" fill="url('#vista-parcial-precio-7')" id="b-71"></rect>
-											<text id="txt-b-71" x="545" y="282" class="t1" text-anchor="middle" alignment-baseline="middle">71</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<rect width="14" height="14" x="521" y="262" fill="url('#vista-parcial-precio-7')" id="b-69"></rect>
-											<text id="txt-b-69" x="528" y="270" class="t1" text-anchor="middle" alignment-baseline="middle">69</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<rect width="14" height="14" x="503" y="252" fill="url('#vista-parcial-precio-7')" id="b-67"></rect>
-											<text id="txt-b-67" x="510" y="260" class="t1" text-anchor="middle" alignment-baseline="middle">67</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<rect width="14" height="14" x="486" y="240" fill="url('#vista-parcial-precio-7')" id="b-65"></rect>
-											<text id="txt-b-65" x="493" y="248" class="t1" text-anchor="middle" alignment-baseline="middle">65</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<rect width="14" height="14" x="467" y="228" fill="url('#vista-parcial-precio-7')" id="b-63"></rect>
-											<text id="txt-b-63" x="474" y="236" class="t1" text-anchor="middle" alignment-baseline="middle">63</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<rect width="14" height="14" x="442" y="209" fill="url('#vista-parcial-precio-7')" id="b-61"></rect>
-											<text id="txt-b-61" x="449" y="217" class="t1" text-anchor="middle" alignment-baseline="middle">61</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<rect width="14" height="14" x="424" y="197" fill="url('#vista-parcial-precio-7')" id="b-59"></rect>
-											<text id="txt-b-59" x="431" y="205" class="t1" text-anchor="middle" alignment-baseline="middle">59</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<rect width="14" height="14" x="406" y="185" fill="url('#vista-parcial-precio-7')" id="b-57"></rect>
-											<text id="txt-b-57" x="413" y="193" class="t1" text-anchor="middle" alignment-baseline="middle">57</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<rect width="14" height="14" x="388" y="173" fill="url('#vista-parcial-precio-7')" id="b-55"></rect>
-											<text id="txt-b-55" x="395" y="181" class="t1" text-anchor="middle" alignment-baseline="middle">55</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<rect width="14" height="14" x="370" y="161" fill="url('#vista-parcial-precio-7')" id="b-53"></rect>
-											<text id="txt-b-53" x="377" y="169" class="t1" text-anchor="middle" alignment-baseline="middle">53</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<rect width="14" height="14" x="352" y="149" fill="url('#vista-parcial-precio-7')" id="b-51"></rect>
-											<text id="txt-b-51" x="359" y="157" class="t1" text-anchor="middle" alignment-baseline="middle">51</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<rect width="14" height="14" x="324" y="132" fill="url('#vista-parcial-precio-7')" id="b-49"></rect>
-											<text id="txt-b-49" x="331" y="140" class="t1" text-anchor="middle" alignment-baseline="middle">49</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<rect width="14" height="14" x="306" y="121" fill="url('#vista-parcial-precio-7')" id="b-47"></rect>
-											<text id="txt-b-47" x="313" y="129" class="t1" text-anchor="middle" alignment-baseline="middle">47</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<rect width="14" height="14" x="287" y="110" fill="url('#vista-parcial-precio-6')" id="b-45"></rect>
-											<text id="txt-b-45" x="294" y="118" class="t1" text-anchor="middle" alignment-baseline="middle">45</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<rect width="14" height="14" x="269" y="98" fill="url('#vista-parcial-precio-6')" id="b-43"></rect>
-											<text id="txt-b-43" x="276" y="106" class="t1" text-anchor="middle" alignment-baseline="middle">43</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<rect width="14" height="14" x="253" y="86" fill="url('#vista-parcial-precio-6')" id="b-41"></rect>
-											<text id="txt-b-41" x="260" y="94" class="t1" text-anchor="middle" alignment-baseline="middle">41</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<rect width="14" height="14" x="236" y="76" fill="url('#vista-parcial-precio-6')" id="b-39"></rect>
-											<text id="txt-b-39" x="243" y="84" class="t1" text-anchor="middle" alignment-baseline="middle">39</text>
-										</a>
-
-
-										<text id="txt" x="210" y="57" class="t2" text-anchor="middle" alignment-baseline="middle">C</text>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<rect width="14" height="14" x="524" y="226" fill="url('#vista-parcial-precio-7')" id="c-45"></rect>
-											<text id="txt-c-45" x="531" y="234" class="t1" text-anchor="middle" alignment-baseline="middle">45</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">	
-											<rect width="14" height="14" x="507" y="216" fill="url('#vista-parcial-precio-7')" id="c-43"></rect>
-											<text id="txt-c-43" x="514" y="224" class="t1" text-anchor="middle" alignment-baseline="middle">43</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">	
-											<rect width="14" height="14" x="490" y="206" fill="url('#vista-parcial-precio-7')" id="c-41"></rect>
-											<text id="txt-c-41" x="497" y="214" class="t1" text-anchor="middle" alignment-baseline="middle">41</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">	
-											<rect width="14" height="14" x="456" y="182" fill="url('#vista-parcial-precio-7')" id="c-39"></rect>
-											<text id="txt-c-39" x="463" y="190" class="t1" text-anchor="middle" alignment-baseline="middle">39</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">	
-											<rect width="14" height="14" x="439" y="172" fill="url('#vista-parcial-precio-7')" id="c-37"></rect>
-											<text id="txt-c-37" x="446" y="180" class="t1" text-anchor="middle" alignment-baseline="middle">37</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">	
-											<rect width="14" height="14" x="422" y="160" fill="url('#vista-parcial-precio-7')" id="c-35"></rect>
-											<text id="txt-c-35" x="429" y="168" class="t1" text-anchor="middle" alignment-baseline="middle">35</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">	
-											<rect width="14" height="14" x="405" y="149" fill="url('#vista-parcial-precio-7')" id="c-33"></rect>
-											<text id="txt-c-33" x="412" y="157" class="t1" text-anchor="middle" alignment-baseline="middle">33</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">	
-											<rect width="14" height="14" x="388" y="136" fill="url('#vista-parcial-precio-7')" id="c-31"></rect>
-											<text id="txt-c-31" x="395" y="144" class="t1" text-anchor="middle" alignment-baseline="middle">31</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">	
-											<rect width="14" height="14" x="371" y="126" fill="url('#vista-parcial-precio-7')" id="c-29"></rect>
-											<text id="txt-c-29" x="378" y="134" class="t1" text-anchor="middle" alignment-baseline="middle">29</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">	
-											<rect width="14" height="14" x="337" y="106" fill="url('#vista-parcial-precio-7')" id="c-27"></rect>
-											<text id="txt-c-27" x="344" y="114" class="t1" text-anchor="middle" alignment-baseline="middle">27</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">	
-											<rect width="14" height="14" x="320" y="96" fill="url('#vista-parcial-precio-7')" id="c-25"></rect>
-											<text id="txt-c-25" x="327" y="104" class="t1" text-anchor="middle" alignment-baseline="middle">25</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">	
-											<rect width="14" height="14" x="303" y="86" fill="url('#vista-parcial-precio-7')" id="c-23"></rect>
-											<text id="txt-c-23" x="310" y="94" class="t1" text-anchor="middle" alignment-baseline="middle">23</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">	
-											<rect width="14" height="14" x="286" y="76" fill="url('#vista-parcial-precio-7')" id="c-21"></rect>
-											<text id="txt-c-21" x="293" y="84" class="t1" text-anchor="middle" alignment-baseline="middle">21</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">	
-											<rect width="14" height="14" x="269" y="66" fill="url('#vista-parcial-precio-5')" id="c-19"></rect>
-											<text id="txt-c-19" x="276" y="74" class="t1" text-anchor="middle" alignment-baseline="middle">19</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">	
-											<rect width="14" height="14" x="253" y="56" fill="url('#vista-parcial-precio-5')" id="c-17"></rect>
-											<text id="txt-c-17" x="260" y="64" class="t1" text-anchor="middle" alignment-baseline="middle">17</text>
-										</a>
+										<text id="txt" x="200" y="51" class="t2" text-anchor="middle" alignment-baseline="middle">C</text>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">	
+												<rect width="14" height="14" x="510" y="226" fill="url('#vista-parcial-precio-7')" id="c-45"></rect>
+												<text id="txt-c-45" x="517" y="234" class="t1" text-anchor="middle" alignment-baseline="middle">45</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<rect width="14" height="14" x="493" y="216" fill="url('#vista-parcial-precio-7')" id="c-43"></rect>
+												<text id="txt-c-43" x="500" y="224" class="t1" text-anchor="middle" alignment-baseline="middle">43</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<rect width="14" height="14" x="476" y="206" fill="url('#vista-parcial-precio-7')" id="c-41"></rect>
+												<text id="txt-c-41" x="483" y="214" class="t1" text-anchor="middle" alignment-baseline="middle">41</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<rect width="14" height="14" x="442" y="181" fill="url('#vista-parcial-precio-7')" id="c-39"></rect>
+												<text id="txt-c-39" x="449" y="189" class="t1" text-anchor="middle" alignment-baseline="middle">39</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<rect width="14" height="14" x="425" y="170" fill="url('#vista-parcial-precio-7')" id="c-37"></rect>
+												<text id="txt-c-37" x="432" y="178" class="t1" text-anchor="middle" alignment-baseline="middle">37</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<rect width="14" height="14" x="408" y="159" fill="url('#vista-parcial-precio-7')" id="c-35"></rect>
+												<text id="txt-c-35" x="415" y="167" class="t1" text-anchor="middle" alignment-baseline="middle">35</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<rect width="14" height="14" x="391" y="148" fill="url('#vista-parcial-precio-7')" id="c-33"></rect>
+												<text id="txt-c-33" x="398" y="156" class="t1" text-anchor="middle" alignment-baseline="middle">33</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<rect width="14" height="14" x="374" y="137" fill="url('#vista-parcial-precio-7')" id="c-31"></rect>
+												<text id="txt-c-31" x="381" y="145" class="t1" text-anchor="middle" alignment-baseline="middle">31</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<rect width="14" height="14" x="357" y="127" fill="url('#vista-parcial-precio-7')" id="c-29"></rect>
+												<text id="txt-c-29" x="364" y="135" class="t1" text-anchor="middle" alignment-baseline="middle">29</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<rect width="14" height="14" x="323" y="106" fill="url('#vista-parcial-precio-7')" id="c-27"></rect>
+												<text id="txt-c-27" x="330" y="114" class="t1" text-anchor="middle" alignment-baseline="middle">27</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<rect width="14" height="14" x="306" y="96" fill="url('#vista-parcial-precio-7')" id="c-25"></rect>
+												<text id="txt-c-25" x="313" y="104" class="t1" text-anchor="middle" alignment-baseline="middle">25</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<rect width="14" height="14" x="289" y="86" fill="url('#vista-parcial-precio-7')" id="c-23"></rect>
+												<text id="txt-c-23" x="296" y="94" class="t1" text-anchor="middle" alignment-baseline="middle">23</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="279" cy="83" fill="url('#vista-parcial-precio-7')" id="c-21"/>
+												<text id="txt-c-21" x="279" y="84" class="t1" text-anchor="middle" alignment-baseline="middle">21</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="262" cy="73" fill="url('#vista-parcial-precio-5')" id="c-19"/>
+												<text id="txt-c-19" x="262" y="74" class="t1" text-anchor="middle" alignment-baseline="middle">19</text>
+											</a>
+											<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+												<circle r="8" cx="245" cy="63" fill="url('#vista-parcial-precio-5')" id="c-17"/>
+												<text id="txt-c-17" x="245" y="64" class="t1" text-anchor="middle" alignment-baseline="middle">17</text>
+											</a>
+										<text id="txt" x="537" y="248" class="t2" text-anchor="middle" alignment-baseline="middle">C</text>
 									</g>
 									<g id="division">
 										 <line x1="50" y1="460" x2="700" y2="460" stroke="gray" stroke-width="1" />
@@ -2852,7 +2852,7 @@
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
 											<circle r="8" cx="690" cy="70" class="precio-2" id="p17-7"/>
-											<text id="txt-p17-4" x="690" y="71" class="t1" text-anchor="middle" alignment-baseline="middle">7</text>
+											<text id="txt-p17-7" x="690" y="71" class="t1" text-anchor="middle" alignment-baseline="middle">7</text>
 										</a>
 									</g>
 									<g id="division">
@@ -3704,7 +3704,7 @@
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
 											<circle r="8" cx="490" cy="70" class="precio-2" id="p21-7"/>
-											<text id="txt-p21-4" x="490" y="71" class="t1" text-anchor="middle" alignment-baseline="middle">7</text>
+											<text id="txt-p21-7" x="490" y="71" class="t1" text-anchor="middle" alignment-baseline="middle">7</text>
 										</a>
 									</g>
 									<g id="palco-19">
@@ -3735,7 +3735,7 @@
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
 											<circle r="8" cx="540" cy="70" class="precio-2" id="p19-7"/>
-											<text id="txt-p19-4" x="540" y="71" class="t1" text-anchor="middle" alignment-baseline="middle">7</text>
+											<text id="txt-p19-7" x="540" y="71" class="t1" text-anchor="middle" alignment-baseline="middle">7</text>
 										</a>
 									</g>
 									<g id="palco-17">
@@ -3770,7 +3770,7 @@
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
 											<circle r="8" cx="670" cy="80" class="precio-2" id="p17-7"/>
-											<text id="txt-p17-4" x="670" y="81" class="t1" text-anchor="middle" alignment-baseline="middle">7</text>
+											<text id="txt-p17-7" x="670" y="81" class="t1" text-anchor="middle" alignment-baseline="middle">7</text>
 										</a>
 									</g>
 									<g id="division">
@@ -4565,7 +4565,7 @@
 										<text x="370" y="31" class="t2" text-anchor="middle" alignment-baseline="middle">T</text>
 									</g>
 									<g id="t-der">
-										<a data-bs-toggle="modal" data-bs-target="g#agreaButaca" class="btn-txt-butaca">
+										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
 											<circle r="8" cx="530" cy="30" class="precio-2" id="t-15"/>
 											<text id="txt-t-15" x="530" y="31" class="t1" text-anchor="middle" alignment-baseline="middle">15</text>
 										</a>
@@ -5775,14 +5775,13 @@
 									</g>
 									<g id="h-izq">
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<!-- <rect width="15" height="15" x="3" y="282" class="nodisponible" /> -->
 											<circle r="8" cx="10" cy="290" fill="url('#vista-parcial-precio-4')" id="h-36"/>
 											<text id="txt-h-36" x="10" y="291" class="t1" text-anchor="middle" alignment-baseline="middle">36</text>
 										</a>
-										<!-- <a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca btn-txt-butaca-nodisponible"> -->
+										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca btn-txt-butaca-nodisponible">
 											<circle r="8" cx="30" cy="290" class="nodisponible" fill="url('#vista-parcial-precio-4')" id="h-34"/>
 											<text id="txt-h-34" x="30" y="291" class="t1-nodisponible" text-anchor="middle" alignment-baseline="middle">34</text>
-										<!-- </a> -->
+										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
 											<circle r="8" cx="50" cy="290" fill="url('#vista-parcial-precio-4')" id="h-32"/>
 											<text id="txt-h-32" x="50" y="291" class="t1" text-anchor="middle" alignment-baseline="middle">32</text>
@@ -6764,203 +6763,205 @@
 										 <line x1="750" y1="480" x2="700" y2="460" stroke="gray" stroke-width="1" />
 									</g>
 									<g id="foso-izq">
+										<text x="370" y="491" class="t2" text-anchor="middle" alignment-baseline="middle">2</text>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="90" cy="490" class="precio-gold" id="foso-24"/>
-											<text id="txt-foso-24" x="90" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">24</text>
+											<circle r="8" cx="90" cy="490" class="precio-gold" id="foso-2-24"/>
+											<text id="txt-foso-2-24" x="90" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">24</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="110" cy="490" class="precio-gold" id="foso-22"/>
-											<text id="txt-foso-22" x="110" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">22</text>
+											<circle r="8" cx="110" cy="490" class="precio-gold" id="foso-2-22"/>
+											<text id="txt-foso-2-22" x="110" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">22</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="130" cy="490" class="precio-gold" id="foso-20"/>
-											<text id="txt-foso-20" x="130" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">20</text>
+											<circle r="8" cx="130" cy="490" class="precio-gold" id="foso-2-20"/>
+											<text id="txt-foso-2-20" x="130" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">20</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="150" cy="490" class="precio-gold" id="foso-18"/>
-											<text id="txt-foso-18" x="150" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">18</text>
+											<circle r="8" cx="150" cy="490" class="precio-gold" id="foso-2-18"/>
+											<text id="txt-foso-2-18" x="150" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">18</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="170" cy="490" class="precio-gold" id="foso-16"/>
-											<text id="txt-foso-16" x="170" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">16</text>
+											<circle r="8" cx="170" cy="490" class="precio-gold" id="foso-2-16"/>
+											<text id="txt-foso-2-16" x="170" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">16</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="190" cy="490" class="precio-gold" id="foso-14"/>
-											<text id="txt-foso-14" x="190" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">14</text>
+											<circle r="8" cx="190" cy="490" class="precio-gold" id="foso-2-14"/>
+											<text id="txt-foso-2-14" x="190" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">14</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="210" cy="490" class="precio-gold" id="foso-12"/>
-											<text id="txt-foso-12" x="210" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">12</text>
+											<circle r="8" cx="210" cy="490" class="precio-gold" id="foso-2-12"/>
+											<text id="txt-foso-2-12" x="210" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">12</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="230" cy="490" class="precio-gold" id="foso-10"/>
-											<text id="txt-foso-10" x="230" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">10</text>
+											<circle r="8" cx="230" cy="490" class="precio-gold" id="foso-2-10"/>
+											<text id="txt-foso-2-10" x="230" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">10</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="250" cy="490" class="precio-gold" id="foso-8"/>
-											<text id="txt-foso-8" x="250" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">8</text>
+											<circle r="8" cx="250" cy="490" class="precio-gold" id="foso-2-8"/>
+											<text id="txt-foso-2-8" x="250" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">8</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="270" cy="490" class="precio-gold" id="foso-6"/>
-											<text id="txt-foso-6" x="270" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">6</text>
+											<circle r="8" cx="270" cy="490" class="precio-gold" id="foso-2-6"/>
+											<text id="txt-foso-2-6" x="270" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">6</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="290" cy="490" class="precio-gold" id="foso-4"/>
-											<text id="txt-foso-4" x="290" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">4</text>
+											<circle r="8" cx="290" cy="490" class="precio-gold" id="foso-2-4"/>
+											<text id="txt-foso-2-4" x="290" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">4</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="310" cy="490" class="precio-gold" id="foso-2"/>
-											<text id="txt-foso-2" x="310" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">2</text>
+											<circle r="8" cx="310" cy="490" class="precio-gold" id="foso-2-2"/>
+											<text id="txt-foso-2-2" x="310" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">2</text>
+										</a>
+										<text x="370" y="511" class="t2" text-anchor="middle" alignment-baseline="middle">1</text>
+										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
+											<circle r="8" cx="90" cy="510" class="precio-gold" id="foso-1-24"/>
+											<text id="txt-foso-1-24" x="90" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">24</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="90" cy="510" class="precio-gold" id="foso-24"/>
-											<text id="txt-foso-24" x="90" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">24</text>
+											<circle r="8" cx="110" cy="510" class="precio-gold" id="foso-1-22"/>
+											<text id="txt-foso-1-22" x="110" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">22</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="110" cy="510" class="precio-gold" id="foso-22"/>
-											<text id="txt-foso-22" x="110" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">22</text>
+											<circle r="8" cx="130" cy="510" class="precio-gold" id="foso-1-20"/>
+											<text id="txt-foso-1-20" x="130" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">20</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="130" cy="510" class="precio-gold" id="foso-20"/>
-											<text id="txt-foso-20" x="130" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">20</text>
+											<circle r="8" cx="150" cy="510" class="precio-gold" id="foso-1-18"/>
+											<text id="txt-foso-1-18" x="150" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">18</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="150" cy="510" class="precio-gold" id="foso-18"/>
-											<text id="txt-foso-18" x="150" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">18</text>
+											<circle r="8" cx="170" cy="510" class="precio-gold" id="foso-1-16"/>
+											<text id="txt-foso-1-16" x="170" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">16</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="170" cy="510" class="precio-gold" id="foso-16"/>
-											<text id="txt-foso-16" x="170" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">16</text>
+											<circle r="8" cx="190" cy="510" class="precio-gold" id="foso-1-14"/>
+											<text id="txt-foso-1-14" x="190" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">14</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="190" cy="510" class="precio-gold" id="foso-14"/>
-											<text id="txt-foso-14" x="190" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">14</text>
+											<circle r="8" cx="210" cy="510" class="precio-gold" id="foso-1-12"/>
+											<text id="txt-foso-1-12" x="210" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">12</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="210" cy="510" class="precio-gold" id="foso-12"/>
-											<text id="txt-foso-12" x="210" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">12</text>
+											<circle r="8" cx="230" cy="510" class="precio-gold" id="foso-1-10"/>
+											<text id="txt-foso-1-10" x="230" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">10</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="230" cy="510" class="precio-gold" id="foso-10"/>
-											<text id="txt-foso-10" x="230" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">10</text>
+											<circle r="8" cx="250" cy="510" class="precio-gold" id="foso-1-8"/>
+											<text id="txt-foso-1-8" x="250" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">8</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="250" cy="510" class="precio-gold" id="foso-8"/>
-											<text id="txt-foso-8" x="250" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">8</text>
+											<circle r="8" cx="270" cy="510" class="precio-gold" id="foso-1-6"/>
+											<text id="txt-foso-1-6" x="270" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">6</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="270" cy="510" class="precio-gold" id="foso-6"/>
-											<text id="txt-foso-6" x="270" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">6</text>
+											<circle r="8" cx="290" cy="510" class="precio-gold" id="foso-1-4"/>
+											<text id="txt-foso-1-4" x="290" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">4</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="290" cy="510" class="precio-gold" id="foso-4"/>
-											<text id="txt-foso-4" x="290" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">4</text>
-										</a>
-										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="310" cy="510" class="precio-gold" id="foso-2"/>
-											<text id="txt-foso-2" x="310" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">2</text>
+											<circle r="8" cx="310" cy="510" class="precio-gold" id="foso-1-2"/>
+											<text id="txt-foso-1-2" x="310" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">2</text>
 										</a>
 									</g>
 									<g id="foso-der">
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="650" cy="490" class="precio-gold" id="foso-23"/>
-											<text id="txt-foso-23" x="650" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">23</text>
+											<circle r="8" cx="650" cy="490" class="precio-gold" id="foso-2-23"/>
+											<text id="txt-foso-2-23" x="650" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">23</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="630" cy="490" class="precio-gold" id="foso-21"/>
-											<text id="txt-foso-21" x="630" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">21</text>
+											<circle r="8" cx="630" cy="490" class="precio-gold" id="foso-2-21"/>
+											<text id="txt-foso-2-21" x="630" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">21</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="610" cy="490" class="precio-gold" id="foso-19"/>
-											<text id="txt-foso-19" x="610" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">19</text>
+											<circle r="8" cx="610" cy="490" class="precio-gold" id="foso-2-19"/>
+											<text id="txt-foso-2-19" x="610" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">19</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="590" cy="490" class="precio-gold" id="foso-17"/>
-											<text id="txt-foso-17" x="590" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">17</text>
+											<circle r="8" cx="590" cy="490" class="precio-gold" id="foso-2-17"/>
+											<text id="txt-foso-2-17" x="590" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">17</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="570" cy="490" class="precio-gold" id="foso-15"/>
-											<text id="txt-foso-15" x="570" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">15</text>
+											<circle r="8" cx="570" cy="490" class="precio-gold" id="foso-2-15"/>
+											<text id="txt-foso-2-15" x="570" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">15</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="550" cy="490" class="precio-gold" id="foso-13"/>
-											<text id="txt-foso-13" x="550" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">13</text>
+											<circle r="8" cx="550" cy="490" class="precio-gold" id="foso-2-13"/>
+											<text id="txt-foso-2-13" x="550" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">13</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="530" cy="490" class="precio-gold" id="foso-11"/>
-											<text id="txt-foso-11" x="530" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">11</text>
+											<circle r="8" cx="530" cy="490" class="precio-gold" id="foso-2-11"/>
+											<text id="txt-foso-2-11" x="530" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">11</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="510" cy="490" class="precio-gold" id="foso-9"/>
-											<text id="txt-foso-9" x="510" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">9</text>
+											<circle r="8" cx="510" cy="490" class="precio-gold" id="foso-2-9"/>
+											<text id="txt-foso-2-9" x="510" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">9</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="490" cy="490" class="precio-gold" id="foso-7"/>
-											<text id="txt-foso-7" x="490" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">7</text>
+											<circle r="8" cx="490" cy="490" class="precio-gold" id="foso-2-7"/>
+											<text id="txt-foso-2-7" x="490" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">7</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="470" cy="490" class="precio-gold" id="foso-5"/>
-											<text id="txt-foso-5" x="470" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">5</text>
+											<circle r="8" cx="470" cy="490" class="precio-gold" id="foso-2-5"/>
+											<text id="txt-foso-2-5" x="470" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">5</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="450" cy="490" class="precio-gold" id="foso-3"/>
-											<text id="txt-foso-3" x="450" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">3</text>
+											<circle r="8" cx="450" cy="490" class="precio-gold" id="foso-2-3"/>
+											<text id="txt-foso-2-3" x="450" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">3</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="430" cy="490" class="precio-gold" id="foso-1"/>
-											<text id="txt-foso-1" x="430" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">1</text>
+											<circle r="8" cx="430" cy="490" class="precio-gold" id="foso-2-1"/>
+											<text id="txt-foso-2-1" x="430" y="491" class="t1" text-anchor="middle" alignment-baseline="middle">1</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="650" cy="510" class="precio-gold" id="foso-23"/>
-											<text id="txt-foso-23" x="650" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">23</text>
+											<circle r="8" cx="650" cy="510" class="precio-gold" id="foso-1-23"/>
+											<text id="txt-foso-1-23" x="650" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">23</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="630" cy="510" class="precio-gold" id="foso-21"/>
-											<text id="txt-foso-21" x="630" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">21</text>
+											<circle r="8" cx="630" cy="510" class="precio-gold" id="foso-1-21"/>
+											<text id="txt-foso-1-21" x="630" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">21</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="610" cy="510" class="precio-gold" id="foso-19"/>
-											<text id="txt-foso-19" x="610" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">19</text>
+											<circle r="8" cx="610" cy="510" class="precio-gold" id="foso-1-19"/>
+											<text id="txt-foso-1-19" x="610" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">19</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="590" cy="510" class="precio-gold" id="foso-17"/>
-											<text id="txt-foso-17" x="590" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">17</text>
+											<circle r="8" cx="590" cy="510" class="precio-gold" id="foso-1-17"/>
+											<text id="txt-foso-1-17" x="590" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">17</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="570" cy="510" class="precio-gold" id="foso-15"/>
-											<text id="txt-foso-15" x="570" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">15</text>
+											<circle r="8" cx="570" cy="510" class="precio-gold" id="foso-1-15"/>
+											<text id="txt-foso-1-15" x="570" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">15</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="550" cy="510" class="precio-gold" id="foso-13"/>
-											<text id="txt-foso-13" x="550" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">13</text>
+											<circle r="8" cx="550" cy="510" class="precio-gold" id="foso-1-13"/>
+											<text id="txt-foso-1-13" x="550" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">13</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="530" cy="510" class="precio-gold" id="foso-11"/>
-											<text id="txt-foso-11" x="530" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">11</text>
+											<circle r="8" cx="530" cy="510" class="precio-gold" id="foso-1-11"/>
+											<text id="txt-foso-1-11" x="530" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">11</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="510" cy="510" class="precio-gold" id="foso-9"/>
-											<text id="txt-foso-9" x="510" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">9</text>
+											<circle r="8" cx="510" cy="510" class="precio-gold" id="foso-1-9"/>
+											<text id="txt-foso-1-9" x="510" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">9</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="490" cy="510" class="precio-gold" id="foso-7"/>
-											<text id="txt-foso-7" x="490" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">7</text>
+											<circle r="8" cx="490" cy="510" class="precio-gold" id="foso-1-7"/>
+											<text id="txt-foso-1-7" x="490" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">7</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="470" cy="510" class="precio-gold" id="foso-5"/>
-											<text id="txt-foso-5" x="470" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">5</text>
+											<circle r="8" cx="470" cy="510" class="precio-gold" id="foso-1-5"/>
+											<text id="txt-foso-1-5" x="470" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">5</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="450" cy="510" class="precio-gold" id="foso-3"/>
-											<text id="txt-foso-3" x="450" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">3</text>
+											<circle r="8" cx="450" cy="510" class="precio-gold" id="foso-1-3"/>
+											<text id="txt-foso-1-3" x="450" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">3</text>
 										</a>
 										<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
-											<circle r="8" cx="430" cy="510" class="precio-gold" id="foso-1"/>
-											<text id="txt-foso-1" x="430" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">1</text>
+											<circle r="8" cx="430" cy="510" class="precio-gold" id="foso-1-1"/>
+											<text id="txt-foso-1-1" x="430" y="511" class="t1" text-anchor="middle" alignment-baseline="middle">1</text>
 										</a>
 									</g>
 									<g id="escenario">
-										<text x="330" y="530" class="t2" alignment-baseline="middle">ESCENARIO</text>
+										<text x="330" y="550" class="t2" alignment-baseline="middle">ESCENARIO</text>
 									</g>
 								</svg>
 							</div>
@@ -7145,7 +7146,7 @@
 					<text x="370" y="31" class="t2" text-anchor="middle" alignment-baseline="middle">T</text>
 				</g>
 				<g id="t-der">
-					<a data-bs-toggle="modal" data-bs-target="g#agreaButaca" class="btn-txt-butaca">
+					<a data-bs-toggle="modal" data-bs-target="#agregaButaca" class="btn-txt-butaca">
 						<circle r="8" cx="530" cy="30" class="precio-2" id="t-15"/>
 						<text id="txt-t-15" x="530" y="31" class="t1" text-anchor="middle" alignment-baseline="middle">15</text>
 					</a>
