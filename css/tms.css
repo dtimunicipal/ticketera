@@ -17,7 +17,7 @@ p{
 }
 
 
-/*COLORES TMS 2025*/
+/*COLORES TMS*/
 
 /* .s0 { fill: none;stroke: #a49e9e;stroke-miterlimit:100 } */
 .nodisponible{stroke: #e8e8e4; fill: #e8e8e4 !important;}
@@ -34,7 +34,7 @@ p{
 
 .btn-txt-butaca{text-decoration:none; cursor:pointer;}
 .btn-txt-butaca-nodisponible{cursor:not-allowed;}
-.t1 { font-size: 10px;fill: #ffffff;font-weight: 400;font-family: "WorkSans-Regular", "Work Sans" }
+.t1 { font-size: 8px;fill: #ffffff;font-weight: 400;font-family: "WorkSans-Regular", "Work Sans" }
 .t1-nodisponible{visibility: hidden;}
 .t2 { font-size: 14px;fill: #000000;font-weight: 600;font-family: "WorkSans-SemiBold", "Work Sans" }
 .t3 { font-size: 12px;fill: #242424;font-weight: 300;font-family: "WorkSans-SemiBold", "Work Sans" }

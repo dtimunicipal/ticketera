@@ -1,7 +1,7 @@
 <header class="py-3">
   <div class="container d-flex flex-wrap justify-content-center align-items-end">
     <a href="index.php" class="d-flex align-items-center mb-3 mb-lg-0 me-lg-auto link-body-emphasis text-decoration-none">
-      <img src="img/T26_HeaderWeb_Logo_TMS-MuniStgo_Principal.png" alt="Municipal de Santiago - Opera Nacional de Chile" class="img-fluid ps-lg-4" width="350px">
+      <img src="img/Logo_TMS-MuniStgo_Vertical.png" alt="Municipal de Santiago - Opera Nacional de Chile" class="img-fluid ps-lg-4" width="120px">
     </a>
     <!--EL FORMULARIO DEBE SER VISIBLE SOLO EN DESKTOP, EN MOBILE APARECE DENTRO DEL MENU HAMBURGUESA -->
     <form class="col-12 col-lg-auto mb-0 mb-lg-0 d-none d-lg-block" role="search">
